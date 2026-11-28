@@ -1648,5 +1648,10 @@
   "teatro sá da bandeira - sala principal, casino lisboa - auditório...|": null,
   "fórum braga - recinto exterior|": null,
   "salão nobre da assembleia legislativa da madeira|": null,
-  "junto à rotunda da bela vista|": null
+  "junto à rotunda da bela vista|": null,
+  "forum braga - pavilhão|": null,
+  "lisboa centro, loures|lisboa": {
+    "lat": 38.7997328,
+    "lng": -9.1430276
+  }
 }
