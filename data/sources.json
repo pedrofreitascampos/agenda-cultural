@@ -1,73 +1,73 @@
 {
   "agendalx": {
-    "lastFetchAt": "2026-12-02T01:49:47.132Z",
+    "lastFetchAt": "2026-12-03T06:45:40.278Z",
     "lastEventCount": 50,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "culturaptgov": {
-    "lastFetchAt": "2026-12-02T01:49:48.975Z",
-    "lastEventCount": 87,
+    "lastFetchAt": "2026-12-03T06:45:41.877Z",
+    "lastEventCount": 86,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "ccb": {
-    "lastFetchAt": "2026-12-02T01:51:18.083Z",
-    "lastEventCount": 763,
+    "lastFetchAt": "2026-12-03T06:49:32.526Z",
+    "lastEventCount": 770,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "aondevamos": {
-    "lastFetchAt": "2026-12-02T01:51:18.606Z",
+    "lastFetchAt": "2026-12-03T06:49:32.979Z",
     "lastEventCount": 0,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "egeac": {
-    "lastFetchAt": "2026-12-02T01:51:21.263Z",
-    "lastEventCount": 97,
+    "lastFetchAt": "2026-12-03T06:49:35.502Z",
+    "lastEventCount": 95,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "porto": {
-    "lastFetchAt": "2026-12-02T01:51:24.232Z",
+    "lastFetchAt": "2026-12-03T06:49:39.057Z",
     "lastEventCount": 2,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "eventbrite": {
-    "lastFetchAt": "2026-12-02T01:51:24.487Z",
+    "lastFetchAt": "2026-12-03T06:49:39.255Z",
     "lastEventCount": 0,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "pumpkin": {
-    "lastFetchAt": "2026-12-02T01:52:12.285Z",
-    "lastEventCount": 109,
+    "lastFetchAt": "2026-12-03T06:50:47.657Z",
+    "lastEventCount": 129,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "newsletter": {
-    "lastFetchAt": "2026-12-02T01:52:12.285Z",
+    "lastFetchAt": "2026-12-03T06:50:47.657Z",
     "lastEventCount": 0,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "ticketmaster": {
-    "lastFetchAt": "2026-12-02T01:52:12.285Z",
+    "lastFetchAt": "2026-12-03T06:50:47.657Z",
     "lastEventCount": 0,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "meoarena": {
-    "lastFetchAt": "2026-12-02T01:52:13.428Z",
-    "lastEventCount": 29,
+    "lastFetchAt": "2026-12-03T06:50:48.644Z",
+    "lastEventCount": 30,
     "lastError": null,
     "consecutiveFailures": 0
   },
   "ticketline": {
-    "lastFetchAt": "2026-12-02T01:52:16.989Z",
-    "lastEventCount": 57,
+    "lastFetchAt": "2026-12-03T06:50:53.639Z",
+    "lastEventCount": 56,
     "lastError": null,
     "consecutiveFailures": 0
   }
