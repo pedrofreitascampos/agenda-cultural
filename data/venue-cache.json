@@ -1669,5 +1669,9 @@
     "lat": 39.5446938,
     "lng": -8.7177596
   },
-  "auditório do cruzeiro - estoril|": null
+  "auditório do cruzeiro - estoril|": null,
+  "igreja de nossa senhora de fátima|lisboa": {
+    "lat": 38.8785704,
+    "lng": -9.2771287
+  }
 }
